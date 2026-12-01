@@ -8,6 +8,8 @@ description: Homepage Laboratoare
 # CIW Științele Comunicării
 Construcția Interfețelor Web, An I, 2026-2027
 
+---
+
 ## Echipă
 
 ### Curs
@@ -16,6 +18,8 @@ Construcția Interfețelor Web, An I, 2026-2027
 ### Laboratoare
 - Ș.l. Dr. Ing. **Gabriel GUȚU-ROBU**
 - C.ș. III As. Dr. Ing. **Alexandru-Ionel CONSTANTIN**
+
+---
 
 ## Orar
 
@@ -38,6 +42,10 @@ Miercuri 12-14, sala **B219b**
 
 </div>
 
+---
+
+### Resurse
+
 ### Laboratoare
 
 <ul>
@@ -54,4 +62,10 @@ Miercuri 12-14, sala **B219b**
   <li><a href="{{ '/lab10/' | relative_url }}">Laborator 10 (Mi 16.12 - Vi 18.12)</a></li>
   <li><a href="{{ '/lab11/' | relative_url }}">Laborator 11 (săptămâna 11.01-15.01)</a></li>
   <li><a href="{{ '/lab12/' | relative_url }}">Laborator 12 (săptămâna 18.01-22.01)</a></li> -->
+</ul>
+
+### Teme
+
+<ul>
+  <li><a href="{{ '/tema1/' | relative_url }}">Tema 1 (28.11-05.12)</a></li>
 </ul>
