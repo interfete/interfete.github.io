@@ -4,6 +4,7 @@ title: Tema 1
 nav_order: 21
 nav_exclude: false
 search_exclude: false
+page_class: tema1
 ---
 
 ### CIW Științele Comunicării

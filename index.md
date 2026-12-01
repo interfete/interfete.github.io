@@ -3,6 +3,7 @@ layout: default
 title: Acasă
 nav_order: 1
 description: Homepage Laboratoare
+page_class: index
 ---
 
 # CIW Științele Comunicării
