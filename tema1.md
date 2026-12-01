@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Tema 1
-nav_order: 14
-nav_exclude: true
-search_exclude: true
+nav_order: 21
+nav_exclude: false
+search_exclude: false
 ---
 
 ### CIW Științele Comunicării
