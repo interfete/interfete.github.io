@@ -105,24 +105,24 @@ Codul de mai sus selectează toate tag-urile de tip `a` care au atributul `targe
 Selectează elementele care au un atribut setat la o valoare care începe cu șirul specificat.
 
 ```css
-a[href$=".pdf"] {
+a[href^="https://"] {
     color: red;
 }
 ```
 
-Codul de mai sus selectează toate tag-urile de tip `a` care au atributul `href` setat să se termine cu `.pdf` (practic, toate link-urile către fișiere de tip PDF).
+Codul de mai sus selectează toate tag-urile de tip `a` care au atributul `href` setat să înceapă cu `https://` (practic, toate link-urile către resurse ce folosesc HTTPs).
 
 #### Valoare care se termină cu... ($=)
 
 Selectează elementele care au un atribut setat la o valoare care se termină cu șirul specificat.
 
 ```css
-a[href$="https://"] {
+a[href$=".pdf"] {
     color: red;
 }
 ```
 
-Codul de mai sus selectează toate tag-urile de tip `a` care au atributul `href` setat să înceapă cu `https://` (practic, toate link-urile către resurse ce folosesc HTTPs).
+Codul de mai sus selectează toate tag-urile de tip `a` care au atributul `href` setat să se termine cu `.pdf` (practic, toate link-urile către fișiere de tip PDF).
 
 #### Valoare care conține... (*=)
 
