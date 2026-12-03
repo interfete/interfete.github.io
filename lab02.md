@@ -93,11 +93,11 @@ Dacă documentul respectă specificațiile HTML5, validatorul va afișa mesajul:
 6. Structură incorectă a documentului
 
 ### Exerciții
-1. Deschideți fișierul <a href="recipe.xml" download>recipe.xml</a> în browser-ul web, iar apoi în *Visual Studio Code*. Observați modul interactiv în care este afișat conținutul.
+1. Deschideți fișierul <a href="/lab02/recipe.xml" download>recipe.xml</a> în browser-ul web, iar apoi în *Visual Studio Code*. Observați modul interactiv în care este afișat conținutul.
 2. Creați un fișier numit `student.xml` care să descrie informațiile voastre de bază: numele complet, facultatea, anul de studiu și notă dorită.
-3. Deschideți pagina <a href="hello.html" download>hello.html</a> în browser. Găsiți zona în care apare titlul paginii (pe bara de titlu a browser-ului). Modificați titlul de pe bară în *Goodbye World* în loc de *Hello Wolrd*.
+3. Deschideți pagina <a href="/lab02/hello.html" download>hello.html</a> în browser. Găsiți zona în care apare titlul paginii (pe bara de titlu a browser-ului). Modificați titlul de pe bară în *Goodbye World* în loc de *Hello Wolrd*.
 4. Modificați paragraful din pagină (tag-ul `<p>`) astfel încât cuvântul **first** să fie scris cu bold (Hint: folosiți tag-ul `<b>`).
-5. Copiați conținutul fișierului <a href="wrong.html" download>wrong.html</a> în validator-ul *W3C*. Găsiți cele 3 erori și reparați-le.
+5. Copiați conținutul fișierului <a href="/lab02/wrong.html" download>wrong.html</a> în validator-ul *W3C*. Găsiți cele 3 erori și reparați-le.
 6. Verificați folosind validatorul:
 - site-ul [eMAG](https://emag.ro)
 - site-ul [Știrile ProTV](https://stirileprotv.ro)
