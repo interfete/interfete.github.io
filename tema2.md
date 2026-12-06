@@ -10,17 +10,28 @@ search_exclude: true
 ## Tema 2: Landing page personal
 
 ### Obiectiv
-Realizarea unei **pagini de prezentare (*landing page*)** pentru un produs, un serviciu sau un eveniment (la alegere), stilizată folosind **CSS propriu** (`style.css`), fără framework-uri externe (fără Bootstrap).
+Realizarea unei **pagini de prezentare (*landing page*) pentru o carte** (o carte preferată, citită recent sau relevantă pentru voi), stilizată folosind **CSS propriu** (`style.css`).
 
 ---
 
 ### Date calendaristice
-* **Data publicării:** 09.12.2026
-* **Soft deadline:** 19.12.2026, ora 23:59:59
-* **Hard deadline:** 15.01.2027, ora 23:59:59
+* **Data publicării:** 09.12.2026 (accesibilă anticipat de pe 07.12.2026)
+* **Soft deadline:** 16.12.2026, ora 23:59:59
+* **Hard deadline:** 13.01.2027, ora 23:59:59
 
-* **Regula de întârziere:** Pe perioada vacanței de iarnă (20.12.2026 – 10.01.2027) **nu** se scad puncte pentru întârziere. Începând de luni, **11.01.2027**, se aplică o depunctare de **1p** pentru fiecare zi de întârziere până la *hard deadline* (15.01.2027, ora 23:59:59, maxim 5 zile / -5p).
+* **Regula de întârziere:** Pe perioada vacanței de iarnă (19.12.2026 – 10.01.2027) **nu** se scad puncte pentru întârziere. Începând de joi, **17.12.2026**, se aplică o depunctare de **0.5p** (din cele 5p ale temei) pentru fiecare zi de întârziere până la *hard deadline* (12.01.2027, ora 23:59:59, maxim 5 zile / -2.5p), cu excepția zilelor de vacanță!
 * După *hard deadline* nu se mai poate trimite tema!
+
+Astfel, vedeți niște exemple de punctaj maxim în funcție de data de trimitere:
+- trimitere pe 16.12.2026 - maxim 5p (fără depunctare)
+- trimitere pe 17.12.2026 - maxim 4.5p (1 zi x 0.5p depunctare)
+- trimitere pe 18.12.2026 - maxim 4p (2 zile x 0.5p depunctare)
+- trimitere pe 19.12.2026 - maxim 4p (2 zile x 0.5p depunctare - nu se mai fac depunctări suplimentare în vacanță)
+- trimitere pe 25.12.2026 - maxim 4p (2 zile x 0.5p depunctare - nu se mai fac depunctări suplimentare în vacanță)
+- trimitere pe 10.01.2027 - maxim 4p (2 zile x 0.5p depunctare - nu se mai fac depunctări suplimentare în vacanță)
+- trimitere pe 11.01.2027 - maxim 3.5p (3 zile x 0.5p depunctare)
+- trimitere pe 12.01.2027 - maxim 3p (4 zile x 0.5p depunctare)
+- trimitere pe 13.01.2027 - maxim 2.5p (5 zile x 0.5p depunctare)
 
 ---
 
