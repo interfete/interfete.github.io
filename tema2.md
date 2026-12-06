@@ -39,12 +39,12 @@ Astfel, vedeți niște exemple de punctaj maxim în funcție de data de trimiter
 
 #### 1. Structura generală a paginii (`index.html`)
 Pagina trebuie să aibă structura completă HTML5 (`<!DOCTYPE html>`, `<html>`, `<head>`, `<title>`, `<body>`) și să includă următoarele elemente semantice:
-* un `<header>` cu numele vostru adăugat într-un tag `<h1>` (și, opțional, un scurt subtitlu cu domeniul de activitate);
+* un `<header>` cu titlul cărții într-un tag `<h1>` și autorul acesteia într-un subtitlu (de ex. `<p>` sau `<h2>`);
 * o secțiune principală (`<main>`) care să conțină:
-  * o **secțiune de prezentare** în care descrieți produsul, serviciul sau evenimentul promovat și cui i se adresează;
-  * o **secțiune cu 3 carduri** care să prezinte 3 servicii, produse sau opțiuni diferite (de ex. „Postare Reel IG”, „Postare foto IG”, „Campanie Story”), fiecare card având titlu, o scurtă descriere și un buton / link de tip *Call to Action* (de ex. „Detalii” sau „Solicită”);
-  * o **secțiune suplimentară** cu un citat preferat, o recomandare sau un mesaj important (de ex. într-un tag `<blockquote>` sau `<aside>`);
-* un `<footer>` în care veți introduce e-mail-ul vostru și o adresă de contact (de exemplu adresa Universității).
+  * o **secțiune de prezentare** în care descrieți pe scurt subiectul cărții, tema principală și cui i se adresează;
+  * o **secțiune cu 3 carduri** care să prezinte 3 idei/capitole cheie din carte, 3 motive pentru care merită citită sau 3 formate disponibile (de ex. „Ediție tipărită”, „E-book”, „Audiobook”), fiecare card având un titlu, o scurtă descriere și un buton / link de tip *Call to Action* (de ex. „Citește mai mult” sau „Comandă”);
+  * o **secțiune suplimentară** cu un citat preferat din carte sau o recomandare personală (de ex. într-un tag `<blockquote>` sau `<aside>`);
+* un `<footer>` în care veți introduce numele vostru, e-mail-ul și o adresă de contact (de exemplu adresa Universității).
 
 #### 2. Stilizare CSS și Box Model (`style.css`)
 Creați un fișier separat `style.css` și legați-l în `<head>`-ul paginii prin `<link rel="stylesheet" href="style.css">`. Nu folosiți stiluri inline (`style="..."`) în fișierul HTML.
@@ -68,7 +68,7 @@ Includeți în `style.css` **cel puțin o regulă `@media`** simplă (de exemplu
 ### Politica privind utilizarea instrumentelor AI / LLM
 Această temă evaluează capacitatea voastră de a scrie și înțelege cod HTML5 și CSS de bază.
 * Puteți folosi instrumente AI/LLM strict pentru a înțelege concepte teoretice (ex. *„cum funcționează proprietatea padding”* sau *„cum scriu un media query simplu”*), **nu pentru a genera rezolvarea temei**.
-* Utilizarea unui LLM pentru generarea codului HTML/CSS al temei (identificabilă prin texte demonstrative generice, structuri standardizate neadaptate sau nepotriviri între fișiere) atrage o depunctare de **-1.5p**.
+* Utilizarea unui LLM pentru generarea codului HTML/CSS al temei (identificabilă prin texte demonstrative generice, rezumate șablon sau nepotriviri între fișiere) atrage o depunctare de **-1.5p**.
 
 ---
 
@@ -83,7 +83,7 @@ Arhiva va conține **exact** următoarele 2 fișiere (direct în rădăcina arhi
 
 ### Barem notare (max. 5p)
 1. **Structură HTML validă și semantică** (`DOCTYPE`, `<html>`, `<head>`, `<title>`, `<body>`, `<header>`, `<main>`, `<footer>`, `<h1>`) (**1p**)
-2. **Conținutul paginii** (secțiune de prezentare, 3 carduri cu titlu/descriere/CTA, secțiune cu citat/mesaj, date de contact în footer) (**1.5p**)
+2. **Conținutul paginii** (prezentarea cărții, 3 carduri cu titlu/descriere/CTA, secțiune cu citat/recomandare, datele studentului în footer) (**1.5p**)
 3. **Fișier CSS legat și utilizarea Box Model** (`<link>`, selectori de tag și clasă, `padding`, `margin`, `border`, culori lizibile, un card stilizat distinct) (**1.5p**)
 4. **Media query minimal și aspect general** (regulă `@media` funcțională pe ecran îngust + aspect îngrijit, fără `style` inline) (**1p**)
 
