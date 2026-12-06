@@ -7,10 +7,10 @@ search_exclude: false
 page_class: tema1
 ---
 
-### CIW Științele Comunicării
-#### Tema 1: Pagină de rezervare pentru ziua voastră
+# CIW Științele Comunicării
+## Tema 1: Pagină de rezervare pentru ziua voastră
 
-##### Obiectiv
+### Obiectiv
 Realizarea unei **pagini web simple pentru rezervarea unui loc la petrecerea de ziua voastră**, care conține:
 * informații generale despre eveniment prezentate într-un tabel;
 * un formular funcțional pentru rezervare;
@@ -21,7 +21,7 @@ Datele din formular trebuie trimise către un link unic generat de pe [https://w
 
 ---
 
-##### Date calendaristice
+### Date calendaristice
 * **Data publicării:** 28.11.2026
 * **Soft deadline:** 05.12.2026, ora 23:59:59
 * **Hard deadline:** 12.12.2026, ora 23:59:59
@@ -31,9 +31,9 @@ Datele din formular trebuie trimise către un link unic generat de pe [https://w
 
 ---
 
-##### Cerințe specifice
+### Cerințe specifice
 
-###### 1. Descriere generală și cod personal de acces
+#### 1. Descriere generală și cod personal de acces
 Pagina (`index.html`) trebuie să aibă structura completă și corectă de HTML5 (`<!DOCTYPE html>`, `<html>`, `<head>`, `<title>`, `<body>`).
 
 * **Titlul paginii:** trebuie să fie *Zi de naștere Vasile Popescu*, unde *Vasile Popescu* este numele vostru real. Acest titlu trebuie să apară în două locuri:
@@ -44,14 +44,14 @@ Pagina (`index.html`) trebuie să aibă structura completă și corectă de HTML
     `<p id="cod-acces">AP</p>`
   * *Atenție:* Codul este verificat automat în raport cu numele vostru din Moodle. Nu lăsați exemplul `AP` dacă nu sunt inițialele voastre!
 
-###### 2. Programul evenimentului
+#### 2. Programul evenimentului
 Informațiile despre programul evenimentului vor fi prezentate într-un **tabel HTML** (`<table>`). Tabelul trebuie să conțină un antet și următoarele informații: **sărbătorit**, **data și ora** și **locația**.
 
 Condiții de structură pentru tabel:
 * Tabelul trebuie să aibă un rând de antet format din celule `<th>` (de ex. 2 coloane: *Detaliu* și *Informație*);
 * Tabelul trebuie să includă **cel puțin o celulă cu `colspan`** (de ex. un rând de titlu sau o notă finală pe toată lățimea tabelului) și **cel puțin o celulă cu `rowspan`** (de ex. gruparea a două rânduri precum *Locația* și *Orașul* sub aceeași categorie).
 
-###### 3. Formular rezervare
+#### 3. Formular rezervare
 Vizitați [https://webhook.site](https://webhook.site) și obțineți link-ul vostru unic (generat aleator) — sub textul *Your unique URL*. Copiați și păstrați acest link. Pagina trebuie să includă un formular de rezervare care să trimită date către link-ul vostru unic.
 
 Condiții formular:
@@ -63,7 +63,7 @@ Condiții formular:
 * câmpul *număr de persoane* trebuie să permită doar numere între 1 și 3 (`type="number"`, `min="1"`, `max="3"`);
 * formularul trebuie să aibă un buton *Trimite* (`<button type="submit">` sau `<input type="submit">`) care declanșează trimiterea datelor către link-ul unic al studentului de pe Webhook.site.
 
-###### 4. Stilizarea paginii (CSS de bază)
+#### 4. Stilizarea paginii (CSS de bază)
 Creați un fișier separat `style.css` și legați-l în `<head>`-ul paginii prin `<link rel="stylesheet" href="style.css">`. Folosiți doar reguli CSS de bază (fără stiluri inline `style="..."` în fișierul HTML).
 
 Adăugați cel puțin:
@@ -87,7 +87,7 @@ Această temă evaluează capacitatea voastră de a scrie și înțelege cod HTM
 
 ---
 
-##### Trimiterea temei
+### Trimiterea temei
 Tema se va arhiva într-o arhivă **ZIP** cu nume de forma `IDTeams_Grupa.zip`, de exemplu `874761_411H.zip`, unde `IDTeams` este ID-ul vostru unic de pe Microsoft Teams, iar `411H` este grupa voastră. Arhiva va conține **exact** următoarele 4 fișiere (direct în rădăcina arhivei, fără subfoldere):
 * `index.html` — cu codul HTML;
 * `style.css` — cu codul CSS (legat la fișierul HTML);
@@ -98,7 +98,7 @@ Arhiva se va trimite prin Moodle la următoarea adresă: <a href="https://curs.u
 
 ---
 
-##### Barem notare (max. 10p)
+### Barem notare (max. 10p)
 1. **Structura generală** a paginii HTML (`DOCTYPE`, `<html>`, `<head>`, `<title>`, `<body>`) (**1p**)
 2. **Codul personal de acces** (`#cod-acces`) prezent în structura cerută și corect corelat cu numele studentului (**1p**)
 3. **Tabel HTML** complet (existență celule antet `<th>`, existență atribute `colspan` și `rowspan` folosite logic) (**2p**)
@@ -108,7 +108,7 @@ Arhiva se va trimite prin Moodle la următoarea adresă: <a href="https://curs.u
 7. **Selectori CSS** (minim un selector de tag, unul de clasă și unul de id, fiecare cu minim 2 reguli) (**1p**)
 8. **Aspect vizual** lizibil și îngrijit, fără stiluri inline (**1p**)
 
-###### Depunctări (din 10p)
+#### Depunctări (din 10p)
 * pagina HTML nu este validă pe [W3C Markup Validator](https://validator.w3.org/) (apar erori cu roșu; *Warning*-urile nu se depunctează) (**-3p**)
 * fișierul CSS nu este valid pe [W3C CSS Validator](https://jigsaw.w3.org/css-validator/) (apar erori) (**-3p**)
 * folosirea unui LLM / AI pentru generarea rezolvării (**-3p**)
@@ -116,7 +116,7 @@ Arhiva se va trimite prin Moodle la următoarea adresă: <a href="https://curs.u
 * link-ul *Webhook.site* nu este unic (apare la minim 2 studenți) (**-10p**)
 * tema este copiată de la alt student (**-10p**)
 
-###### Limitări
+#### Limitări
 * Majoritatea cerințelor din baremul de notare și depunctările se vor testa folosind un script automat.
 * Numirea incorectă a arhivei duce la punctaj zero pe temă.
 * Lipsa cel puțin a unuia dintre cele 4 fișiere din arhivă (`index.html`, `style.css`, `webhook.txt`, `screenshot.png`/`.jpg`) sau plasarea lor într-un subfolder duce la punctaj zero pe temă.
