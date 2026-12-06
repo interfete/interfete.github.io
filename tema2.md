@@ -7,7 +7,7 @@ search_exclude: true
 ---
 
 # CIW Științele Comunicării
-## Tema 2: Landing page personal
+## Tema 2: Pagină de prezentare pentru o carte
 
 ### Obiectiv
 Realizarea unei **pagini de prezentare (*landing page*) pentru o carte** (o carte preferată, citită recent sau relevantă pentru voi), stilizată folosind **CSS propriu** (`style.css`).
