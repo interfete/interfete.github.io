@@ -19,7 +19,7 @@ Realizarea unei **pagini de prezentare (*landing page*) pentru o carte** (o cart
 * **Soft deadline:** 16.12.2026, ora 23:59:59
 * **Hard deadline:** 13.01.2027, ora 23:59:59
 
-* **Regula de întârziere:** Pe perioada vacanței de iarnă (19.12.2026 – 10.01.2027) **nu** se scad puncte pentru întârziere. Începând de joi, **17.12.2026**, se aplică o depunctare de **0.5p** (din cele 5p ale temei) pentru fiecare zi de întârziere până la *hard deadline* (12.01.2027, ora 23:59:59, maxim 5 zile / -2.5p), cu excepția zilelor de vacanță!
+* **Regula de întârziere:** Pe perioada vacanței de iarnă (19.12.2026 – 10.01.2027) **nu** se scad puncte pentru întârziere. Începând de joi, **17.12.2026**, se aplică o depunctare de **0.5p** (din cele 5p ale temei) pentru fiecare zi de întârziere până la *hard deadline* (13.01.2027, ora 23:59:59, maxim 5 zile / -2.5p), cu excepția zilelor de vacanță!
 * După *hard deadline* nu se mai poate trimite tema!
 
 Astfel, vedeți niște exemple de punctaj maxim în funcție de data de trimitere:
