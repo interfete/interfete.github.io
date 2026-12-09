@@ -1,14 +1,14 @@
 ---
 layout: default
-title: Laborator 10
+title: Laborator 09
 nav_order: 11
-nav_exclude: true
-search_exclude: true
+nav_exclude: false
+search_exclude: false
 ---
 
 # CIW Științele Comunicării
 
-## Laborator 10: Introducere în Bootstrap
+## Laborator 09: Introducere în Bootstrap
 
 ### Introducere
 

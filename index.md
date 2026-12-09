@@ -59,8 +59,8 @@ Miercuri 12-14, sala **B219b**
   <li><a href="{{ '/recap/' | relative_url }}">Recapitulare parțial (săptămâna 16.11-20.11)</a></li>
   <li><a href="{{ '/lab07/' | relative_url }}">Laborator 07 (săptămâna 23.11-27.11)</a></li>
   <li><a href="{{ '/lab08/' | relative_url }}">Laborator 08 (Mi 02.12 - Ma 08.12)</a></li>
-  <!-- <li><a href="{{ '/lab09/' | relative_url }}">Laborator 09 (Mi 09.12 - Ma 15.12)</a></li>
-  <li><a href="{{ '/lab10/' | relative_url }}">Laborator 10 (Mi 16.12 - Vi 18.12)</a></li>
+  <li><a href="{{ '/lab09/' | relative_url }}">Laborator 09 (Mi 09.12 - Ma 15.12)</a></li>
+  <!-- <li><a href="{{ '/lab10/' | relative_url }}">Laborator 10 (Mi 16.12 - Vi 18.12)</a></li>
   <li><a href="{{ '/lab11/' | relative_url }}">Laborator 11 (săptămâna 11.01-15.01)</a></li>
   <li><a href="{{ '/lab12/' | relative_url }}">Laborator 12 (săptămâna 18.01-22.01)</a></li> -->
 </ul>
