@@ -69,4 +69,5 @@ Miercuri 12-14, sala **B219b**
 
 <ul>
   <li><a href="{{ '/tema1/' | relative_url }}">Tema 1 (28.11-05.12)</a></li>
+  <li><a href="{{ '/tema2/' | relative_url }}">Tema 2 (09.12-16.12)</a></li>
 </ul>
